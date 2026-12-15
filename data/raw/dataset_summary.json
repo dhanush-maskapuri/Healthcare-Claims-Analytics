@@ -1,0 +1,23 @@
+{
+  "currency": "INR",
+  "claim_period": "2025-01-01 to 2025-12-31",
+  "record_counts": {
+    "patients.csv": 5000,
+    "providers.csv": 100,
+    "services.csv": 12,
+    "diagnoses.csv": 15,
+    "claims.csv": 25000,
+    "claim_lines.csv": 43906,
+    "claim_payments.csv": 18859,
+    "synthetic_anomaly_ground_truth.csv": 530
+  },
+  "anomaly_scenario_counts": {
+    "Duplicate-like claim pattern": 50,
+    "High claim amount": 100,
+    "High claim frequency": 120,
+    "Provider concentration pattern": 80,
+    "Repeated service pattern": 100,
+    "Temporal expenditure spike": 80
+  },
+  "generation_seed": 20261213
+}

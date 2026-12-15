@@ -1,0 +1,16 @@
+diagnosis_id,diagnosis_code,diagnosis_category,diagnosis_description
+1,D001,General illness,General illness
+2,D002,Respiratory,Respiratory condition
+3,D003,Cardiovascular,Cardiovascular condition
+4,D004,Orthopedic,Orthopedic condition
+5,D005,Gastrointestinal,Gastrointestinal condition
+6,D006,Endocrine,Endocrine condition
+7,D007,Dermatology,Skin condition
+8,D008,Neurological,Neurological condition
+9,D009,Preventive,Preventive care
+10,D010,Injury,Injury-related care
+11,D011,Renal,Renal condition
+12,D012,Ophthalmology,Eye condition
+13,D013,Dental,Dental condition
+14,D014,Maternal,Maternal care
+15,D015,Other,Other condition

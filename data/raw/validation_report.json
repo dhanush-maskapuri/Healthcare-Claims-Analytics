@@ -1,0 +1,13 @@
+{
+  "exactly_25000_claims": true,
+  "unique_claim_numbers": true,
+  "patient_foreign_keys_valid": true,
+  "provider_foreign_keys_valid": true,
+  "diagnosis_foreign_keys_valid": true,
+  "claim_line_foreign_keys_valid": true,
+  "payment_foreign_keys_valid": true,
+  "ground_truth_foreign_keys_valid": true,
+  "financial_ordering_valid": true,
+  "successful_payments_reconcile": true,
+  "positive_claim_line_quantities": true
+}

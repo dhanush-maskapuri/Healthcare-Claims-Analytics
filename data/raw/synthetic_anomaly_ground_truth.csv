@@ -1,0 +1,531 @@
+anomaly_id,claim_id,anomaly_type,anomaly_level,injection_reason,is_injected_anomaly
+1,19263,High claim amount,High,Service-line prices and submitted amount multiplied by a controlled factor,1
+2,19620,High claim amount,High,Service-line prices and submitted amount multiplied by a controlled factor,1
+3,19575,High claim amount,High,Service-line prices and submitted amount multiplied by a controlled factor,1
+4,4651,High claim amount,High,Service-line prices and submitted amount multiplied by a controlled factor,1
+5,9414,High claim amount,High,Service-line prices and submitted amount multiplied by a controlled factor,1
+6,3281,High claim amount,High,Service-line prices and submitted amount multiplied by a controlled factor,1
+7,17349,High claim amount,High,Service-line prices and submitted amount multiplied by a controlled factor,1
+8,7096,High claim amount,High,Service-line prices and submitted amount multiplied by a controlled factor,1
+9,2661,High claim amount,High,Service-line prices and submitted amount multiplied by a controlled factor,1
+10,1568,High claim amount,High,Service-line prices and submitted amount multiplied by a controlled factor,1
+11,17079,High claim amount,High,Service-line prices and submitted amount multiplied by a controlled factor,1
+12,3625,High claim amount,High,Service-line prices and submitted amount multiplied by a controlled factor,1
+13,1710,High claim amount,High,Service-line prices and submitted amount multiplied by a controlled factor,1
+14,24391,High claim amount,High,Service-line prices and submitted amount multiplied by a controlled factor,1
+15,8681,High claim amount,High,Service-line prices and submitted amount multiplied by a controlled factor,1
+16,9595,High claim amount,High,Service-line prices and submitted amount multiplied by a controlled factor,1
+17,16626,High claim amount,High,Service-line prices and submitted amount multiplied by a controlled factor,1
+18,18528,High claim amount,High,Service-line prices and submitted amount multiplied by a controlled factor,1
+19,23983,High claim amount,High,Service-line prices and submitted amount multiplied by a controlled factor,1
+20,6726,High claim amount,High,Service-line prices and submitted amount multiplied by a controlled factor,1
+21,14708,High claim amount,High,Service-line prices and submitted amount multiplied by a controlled factor,1
+22,20486,High claim amount,High,Service-line prices and submitted amount multiplied by a controlled factor,1
+23,15212,High claim amount,High,Service-line prices and submitted amount multiplied by a controlled factor,1
+24,5185,High claim amount,High,Service-line prices and submitted amount multiplied by a controlled factor,1
+25,3593,High claim amount,High,Service-line prices and submitted amount multiplied by a controlled factor,1
+26,4745,High claim amount,High,Service-line prices and submitted amount multiplied by a controlled factor,1
+27,4024,High claim amount,High,Service-line prices and submitted amount multiplied by a controlled factor,1
+28,17546,High claim amount,High,Service-line prices and submitted amount multiplied by a controlled factor,1
+29,2916,High claim amount,High,Service-line prices and submitted amount multiplied by a controlled factor,1
+30,8817,High claim amount,High,Service-line prices and submitted amount multiplied by a controlled factor,1
+31,24720,High claim amount,High,Service-line prices and submitted amount multiplied by a controlled factor,1
+32,12769,High claim amount,High,Service-line prices and submitted amount multiplied by a controlled factor,1
+33,21206,High claim amount,High,Service-line prices and submitted amount multiplied by a controlled factor,1
+34,20782,High claim amount,High,Service-line prices and submitted amount multiplied by a controlled factor,1
+35,3682,High claim amount,High,Service-line prices and submitted amount multiplied by a controlled factor,1
+36,919,High claim amount,High,Service-line prices and submitted amount multiplied by a controlled factor,1
+37,9744,High claim amount,High,Service-line prices and submitted amount multiplied by a controlled factor,1
+38,17437,High claim amount,High,Service-line prices and submitted amount multiplied by a controlled factor,1
+39,21326,High claim amount,High,Service-line prices and submitted amount multiplied by a controlled factor,1
+40,15723,High claim amount,High,Service-line prices and submitted amount multiplied by a controlled factor,1
+41,19066,High claim amount,High,Service-line prices and submitted amount multiplied by a controlled factor,1
+42,13548,High claim amount,High,Service-line prices and submitted amount multiplied by a controlled factor,1
+43,12249,High claim amount,High,Service-line prices and submitted amount multiplied by a controlled factor,1
+44,6526,High claim amount,High,Service-line prices and submitted amount multiplied by a controlled factor,1
+45,19916,High claim amount,High,Service-line prices and submitted amount multiplied by a controlled factor,1
+46,3036,High claim amount,High,Service-line prices and submitted amount multiplied by a controlled factor,1
+47,6022,High claim amount,High,Service-line prices and submitted amount multiplied by a controlled factor,1
+48,3880,High claim amount,High,Service-line prices and submitted amount multiplied by a controlled factor,1
+49,5983,High claim amount,High,Service-line prices and submitted amount multiplied by a controlled factor,1
+50,13640,High claim amount,High,Service-line prices and submitted amount multiplied by a controlled factor,1
+51,12290,High claim amount,High,Service-line prices and submitted amount multiplied by a controlled factor,1
+52,13974,High claim amount,High,Service-line prices and submitted amount multiplied by a controlled factor,1
+53,14762,High claim amount,High,Service-line prices and submitted amount multiplied by a controlled factor,1
+54,24227,High claim amount,High,Service-line prices and submitted amount multiplied by a controlled factor,1
+55,1095,High claim amount,High,Service-line prices and submitted amount multiplied by a controlled factor,1
+56,21582,High claim amount,High,Service-line prices and submitted amount multiplied by a controlled factor,1
+57,18309,High claim amount,High,Service-line prices and submitted amount multiplied by a controlled factor,1
+58,13007,High claim amount,High,Service-line prices and submitted amount multiplied by a controlled factor,1
+59,7085,High claim amount,High,Service-line prices and submitted amount multiplied by a controlled factor,1
+60,23608,High claim amount,High,Service-line prices and submitted amount multiplied by a controlled factor,1
+61,8657,High claim amount,High,Service-line prices and submitted amount multiplied by a controlled factor,1
+62,9260,High claim amount,High,Service-line prices and submitted amount multiplied by a controlled factor,1
+63,14292,High claim amount,High,Service-line prices and submitted amount multiplied by a controlled factor,1
+64,20767,High claim amount,High,Service-line prices and submitted amount multiplied by a controlled factor,1
+65,3500,High claim amount,High,Service-line prices and submitted amount multiplied by a controlled factor,1
+66,12337,High claim amount,High,Service-line prices and submitted amount multiplied by a controlled factor,1
+67,4433,High claim amount,High,Service-line prices and submitted amount multiplied by a controlled factor,1
+68,20364,High claim amount,High,Service-line prices and submitted amount multiplied by a controlled factor,1
+69,4924,High claim amount,High,Service-line prices and submitted amount multiplied by a controlled factor,1
+70,7527,High claim amount,High,Service-line prices and submitted amount multiplied by a controlled factor,1
+71,5992,High claim amount,High,Service-line prices and submitted amount multiplied by a controlled factor,1
+72,14609,High claim amount,High,Service-line prices and submitted amount multiplied by a controlled factor,1
+73,15377,High claim amount,High,Service-line prices and submitted amount multiplied by a controlled factor,1
+74,10579,High claim amount,High,Service-line prices and submitted amount multiplied by a controlled factor,1
+75,14872,High claim amount,High,Service-line prices and submitted amount multiplied by a controlled factor,1
+76,16716,High claim amount,High,Service-line prices and submitted amount multiplied by a controlled factor,1
+77,2546,High claim amount,High,Service-line prices and submitted amount multiplied by a controlled factor,1
+78,19781,High claim amount,High,Service-line prices and submitted amount multiplied by a controlled factor,1
+79,6111,High claim amount,High,Service-line prices and submitted amount multiplied by a controlled factor,1
+80,23760,High claim amount,High,Service-line prices and submitted amount multiplied by a controlled factor,1
+81,17711,High claim amount,High,Service-line prices and submitted amount multiplied by a controlled factor,1
+82,13971,High claim amount,High,Service-line prices and submitted amount multiplied by a controlled factor,1
+83,14214,High claim amount,High,Service-line prices and submitted amount multiplied by a controlled factor,1
+84,17575,High claim amount,High,Service-line prices and submitted amount multiplied by a controlled factor,1
+85,9192,High claim amount,High,Service-line prices and submitted amount multiplied by a controlled factor,1
+86,19074,High claim amount,High,Service-line prices and submitted amount multiplied by a controlled factor,1
+87,14420,High claim amount,High,Service-line prices and submitted amount multiplied by a controlled factor,1
+88,17774,High claim amount,High,Service-line prices and submitted amount multiplied by a controlled factor,1
+89,18825,High claim amount,High,Service-line prices and submitted amount multiplied by a controlled factor,1
+90,11643,High claim amount,High,Service-line prices and submitted amount multiplied by a controlled factor,1
+91,10279,High claim amount,High,Service-line prices and submitted amount multiplied by a controlled factor,1
+92,7259,High claim amount,High,Service-line prices and submitted amount multiplied by a controlled factor,1
+93,20798,High claim amount,High,Service-line prices and submitted amount multiplied by a controlled factor,1
+94,4639,High claim amount,High,Service-line prices and submitted amount multiplied by a controlled factor,1
+95,2585,High claim amount,High,Service-line prices and submitted amount multiplied by a controlled factor,1
+96,9924,High claim amount,High,Service-line prices and submitted amount multiplied by a controlled factor,1
+97,8181,High claim amount,High,Service-line prices and submitted amount multiplied by a controlled factor,1
+98,23030,High claim amount,High,Service-line prices and submitted amount multiplied by a controlled factor,1
+99,9394,High claim amount,High,Service-line prices and submitted amount multiplied by a controlled factor,1
+100,20391,High claim amount,High,Service-line prices and submitted amount multiplied by a controlled factor,1
+101,8148,High claim frequency,Moderate,Selected patients receive a concentrated share of generated claims,1
+102,10118,High claim frequency,Moderate,Selected patients receive a concentrated share of generated claims,1
+103,9975,High claim frequency,Moderate,Selected patients receive a concentrated share of generated claims,1
+104,15602,High claim frequency,Moderate,Selected patients receive a concentrated share of generated claims,1
+105,3779,High claim frequency,Moderate,Selected patients receive a concentrated share of generated claims,1
+106,3174,High claim frequency,Moderate,Selected patients receive a concentrated share of generated claims,1
+107,23741,High claim frequency,Moderate,Selected patients receive a concentrated share of generated claims,1
+108,18078,High claim frequency,Moderate,Selected patients receive a concentrated share of generated claims,1
+109,8429,High claim frequency,Moderate,Selected patients receive a concentrated share of generated claims,1
+110,14879,High claim frequency,Moderate,Selected patients receive a concentrated share of generated claims,1
+111,12293,High claim frequency,Moderate,Selected patients receive a concentrated share of generated claims,1
+112,272,High claim frequency,Moderate,Selected patients receive a concentrated share of generated claims,1
+113,6964,High claim frequency,Moderate,Selected patients receive a concentrated share of generated claims,1
+114,23865,High claim frequency,Moderate,Selected patients receive a concentrated share of generated claims,1
+115,17199,High claim frequency,Moderate,Selected patients receive a concentrated share of generated claims,1
+116,1103,High claim frequency,Moderate,Selected patients receive a concentrated share of generated claims,1
+117,20459,High claim frequency,Moderate,Selected patients receive a concentrated share of generated claims,1
+118,14664,High claim frequency,Moderate,Selected patients receive a concentrated share of generated claims,1
+119,4678,High claim frequency,Moderate,Selected patients receive a concentrated share of generated claims,1
+120,12957,High claim frequency,Moderate,Selected patients receive a concentrated share of generated claims,1
+121,7843,High claim frequency,Moderate,Selected patients receive a concentrated share of generated claims,1
+122,10520,High claim frequency,Moderate,Selected patients receive a concentrated share of generated claims,1
+123,19247,High claim frequency,Moderate,Selected patients receive a concentrated share of generated claims,1
+124,13708,High claim frequency,Moderate,Selected patients receive a concentrated share of generated claims,1
+125,3189,High claim frequency,Moderate,Selected patients receive a concentrated share of generated claims,1
+126,20620,High claim frequency,Moderate,Selected patients receive a concentrated share of generated claims,1
+127,2253,High claim frequency,Moderate,Selected patients receive a concentrated share of generated claims,1
+128,1043,High claim frequency,Moderate,Selected patients receive a concentrated share of generated claims,1
+129,21800,High claim frequency,Moderate,Selected patients receive a concentrated share of generated claims,1
+130,9963,High claim frequency,Moderate,Selected patients receive a concentrated share of generated claims,1
+131,24269,High claim frequency,Moderate,Selected patients receive a concentrated share of generated claims,1
+132,14916,High claim frequency,Moderate,Selected patients receive a concentrated share of generated claims,1
+133,7846,High claim frequency,Moderate,Selected patients receive a concentrated share of generated claims,1
+134,24347,High claim frequency,Moderate,Selected patients receive a concentrated share of generated claims,1
+135,18228,High claim frequency,Moderate,Selected patients receive a concentrated share of generated claims,1
+136,18204,High claim frequency,Moderate,Selected patients receive a concentrated share of generated claims,1
+137,18291,High claim frequency,Moderate,Selected patients receive a concentrated share of generated claims,1
+138,14507,High claim frequency,Moderate,Selected patients receive a concentrated share of generated claims,1
+139,4746,High claim frequency,Moderate,Selected patients receive a concentrated share of generated claims,1
+140,20123,High claim frequency,Moderate,Selected patients receive a concentrated share of generated claims,1
+141,10783,High claim frequency,Moderate,Selected patients receive a concentrated share of generated claims,1
+142,21535,High claim frequency,Moderate,Selected patients receive a concentrated share of generated claims,1
+143,19424,High claim frequency,Moderate,Selected patients receive a concentrated share of generated claims,1
+144,17920,High claim frequency,Moderate,Selected patients receive a concentrated share of generated claims,1
+145,4555,High claim frequency,Moderate,Selected patients receive a concentrated share of generated claims,1
+146,14787,High claim frequency,Moderate,Selected patients receive a concentrated share of generated claims,1
+147,9806,High claim frequency,Moderate,Selected patients receive a concentrated share of generated claims,1
+148,23978,High claim frequency,Moderate,Selected patients receive a concentrated share of generated claims,1
+149,4976,High claim frequency,Moderate,Selected patients receive a concentrated share of generated claims,1
+150,23313,High claim frequency,Moderate,Selected patients receive a concentrated share of generated claims,1
+151,1294,High claim frequency,Moderate,Selected patients receive a concentrated share of generated claims,1
+152,19248,High claim frequency,Moderate,Selected patients receive a concentrated share of generated claims,1
+153,24532,High claim frequency,Moderate,Selected patients receive a concentrated share of generated claims,1
+154,5563,High claim frequency,Moderate,Selected patients receive a concentrated share of generated claims,1
+155,644,High claim frequency,Moderate,Selected patients receive a concentrated share of generated claims,1
+156,11055,High claim frequency,Moderate,Selected patients receive a concentrated share of generated claims,1
+157,15943,High claim frequency,Moderate,Selected patients receive a concentrated share of generated claims,1
+158,8084,High claim frequency,Moderate,Selected patients receive a concentrated share of generated claims,1
+159,3686,High claim frequency,Moderate,Selected patients receive a concentrated share of generated claims,1
+160,24560,High claim frequency,Moderate,Selected patients receive a concentrated share of generated claims,1
+161,9686,High claim frequency,Moderate,Selected patients receive a concentrated share of generated claims,1
+162,11114,High claim frequency,Moderate,Selected patients receive a concentrated share of generated claims,1
+163,13360,High claim frequency,Moderate,Selected patients receive a concentrated share of generated claims,1
+164,14027,High claim frequency,Moderate,Selected patients receive a concentrated share of generated claims,1
+165,6769,High claim frequency,Moderate,Selected patients receive a concentrated share of generated claims,1
+166,12291,High claim frequency,Moderate,Selected patients receive a concentrated share of generated claims,1
+167,16315,High claim frequency,Moderate,Selected patients receive a concentrated share of generated claims,1
+168,8627,High claim frequency,Moderate,Selected patients receive a concentrated share of generated claims,1
+169,2807,High claim frequency,Moderate,Selected patients receive a concentrated share of generated claims,1
+170,23458,High claim frequency,Moderate,Selected patients receive a concentrated share of generated claims,1
+171,23648,High claim frequency,Moderate,Selected patients receive a concentrated share of generated claims,1
+172,18207,High claim frequency,Moderate,Selected patients receive a concentrated share of generated claims,1
+173,21465,High claim frequency,Moderate,Selected patients receive a concentrated share of generated claims,1
+174,589,High claim frequency,Moderate,Selected patients receive a concentrated share of generated claims,1
+175,13718,High claim frequency,Moderate,Selected patients receive a concentrated share of generated claims,1
+176,7522,High claim frequency,Moderate,Selected patients receive a concentrated share of generated claims,1
+177,12130,High claim frequency,Moderate,Selected patients receive a concentrated share of generated claims,1
+178,16317,High claim frequency,Moderate,Selected patients receive a concentrated share of generated claims,1
+179,4989,High claim frequency,Moderate,Selected patients receive a concentrated share of generated claims,1
+180,803,High claim frequency,Moderate,Selected patients receive a concentrated share of generated claims,1
+181,16946,High claim frequency,Moderate,Selected patients receive a concentrated share of generated claims,1
+182,13491,High claim frequency,Moderate,Selected patients receive a concentrated share of generated claims,1
+183,14030,High claim frequency,Moderate,Selected patients receive a concentrated share of generated claims,1
+184,14379,High claim frequency,Moderate,Selected patients receive a concentrated share of generated claims,1
+185,15252,High claim frequency,Moderate,Selected patients receive a concentrated share of generated claims,1
+186,2731,High claim frequency,Moderate,Selected patients receive a concentrated share of generated claims,1
+187,10530,High claim frequency,Moderate,Selected patients receive a concentrated share of generated claims,1
+188,10533,High claim frequency,Moderate,Selected patients receive a concentrated share of generated claims,1
+189,9950,High claim frequency,Moderate,Selected patients receive a concentrated share of generated claims,1
+190,12613,High claim frequency,Moderate,Selected patients receive a concentrated share of generated claims,1
+191,19972,High claim frequency,Moderate,Selected patients receive a concentrated share of generated claims,1
+192,3009,High claim frequency,Moderate,Selected patients receive a concentrated share of generated claims,1
+193,23127,High claim frequency,Moderate,Selected patients receive a concentrated share of generated claims,1
+194,777,High claim frequency,Moderate,Selected patients receive a concentrated share of generated claims,1
+195,14217,High claim frequency,Moderate,Selected patients receive a concentrated share of generated claims,1
+196,17943,High claim frequency,Moderate,Selected patients receive a concentrated share of generated claims,1
+197,4096,High claim frequency,Moderate,Selected patients receive a concentrated share of generated claims,1
+198,18062,High claim frequency,Moderate,Selected patients receive a concentrated share of generated claims,1
+199,21697,High claim frequency,Moderate,Selected patients receive a concentrated share of generated claims,1
+200,15706,High claim frequency,Moderate,Selected patients receive a concentrated share of generated claims,1
+201,24611,High claim frequency,Moderate,Selected patients receive a concentrated share of generated claims,1
+202,22966,High claim frequency,Moderate,Selected patients receive a concentrated share of generated claims,1
+203,2746,High claim frequency,Moderate,Selected patients receive a concentrated share of generated claims,1
+204,5326,High claim frequency,Moderate,Selected patients receive a concentrated share of generated claims,1
+205,14302,High claim frequency,Moderate,Selected patients receive a concentrated share of generated claims,1
+206,14328,High claim frequency,Moderate,Selected patients receive a concentrated share of generated claims,1
+207,17241,High claim frequency,Moderate,Selected patients receive a concentrated share of generated claims,1
+208,17019,High claim frequency,Moderate,Selected patients receive a concentrated share of generated claims,1
+209,8322,High claim frequency,Moderate,Selected patients receive a concentrated share of generated claims,1
+210,14430,High claim frequency,Moderate,Selected patients receive a concentrated share of generated claims,1
+211,10880,High claim frequency,Moderate,Selected patients receive a concentrated share of generated claims,1
+212,14695,High claim frequency,Moderate,Selected patients receive a concentrated share of generated claims,1
+213,11134,High claim frequency,Moderate,Selected patients receive a concentrated share of generated claims,1
+214,16738,High claim frequency,Moderate,Selected patients receive a concentrated share of generated claims,1
+215,12795,High claim frequency,Moderate,Selected patients receive a concentrated share of generated claims,1
+216,1566,High claim frequency,Moderate,Selected patients receive a concentrated share of generated claims,1
+217,3193,High claim frequency,Moderate,Selected patients receive a concentrated share of generated claims,1
+218,19962,High claim frequency,Moderate,Selected patients receive a concentrated share of generated claims,1
+219,1449,High claim frequency,Moderate,Selected patients receive a concentrated share of generated claims,1
+220,22347,High claim frequency,Moderate,Selected patients receive a concentrated share of generated claims,1
+221,17908,Repeated service pattern,Moderate,Multiple lines in selected claims repeat the same service,1
+222,1059,Repeated service pattern,Moderate,Multiple lines in selected claims repeat the same service,1
+223,21007,Repeated service pattern,Moderate,Multiple lines in selected claims repeat the same service,1
+224,6222,Repeated service pattern,Moderate,Multiple lines in selected claims repeat the same service,1
+225,14509,Repeated service pattern,Moderate,Multiple lines in selected claims repeat the same service,1
+226,12950,Repeated service pattern,Moderate,Multiple lines in selected claims repeat the same service,1
+227,13427,Repeated service pattern,Moderate,Multiple lines in selected claims repeat the same service,1
+228,4697,Repeated service pattern,Moderate,Multiple lines in selected claims repeat the same service,1
+229,9508,Repeated service pattern,Moderate,Multiple lines in selected claims repeat the same service,1
+230,17556,Repeated service pattern,Moderate,Multiple lines in selected claims repeat the same service,1
+231,35,Repeated service pattern,Moderate,Multiple lines in selected claims repeat the same service,1
+232,22883,Repeated service pattern,Moderate,Multiple lines in selected claims repeat the same service,1
+233,17318,Repeated service pattern,Moderate,Multiple lines in selected claims repeat the same service,1
+234,11398,Repeated service pattern,Moderate,Multiple lines in selected claims repeat the same service,1
+235,11003,Repeated service pattern,Moderate,Multiple lines in selected claims repeat the same service,1
+236,11976,Repeated service pattern,Moderate,Multiple lines in selected claims repeat the same service,1
+237,14886,Repeated service pattern,Moderate,Multiple lines in selected claims repeat the same service,1
+238,19018,Repeated service pattern,Moderate,Multiple lines in selected claims repeat the same service,1
+239,10271,Repeated service pattern,Moderate,Multiple lines in selected claims repeat the same service,1
+240,21889,Repeated service pattern,Moderate,Multiple lines in selected claims repeat the same service,1
+241,9806,Repeated service pattern,Moderate,Multiple lines in selected claims repeat the same service,1
+242,1638,Repeated service pattern,Moderate,Multiple lines in selected claims repeat the same service,1
+243,21002,Repeated service pattern,Moderate,Multiple lines in selected claims repeat the same service,1
+244,2370,Repeated service pattern,Moderate,Multiple lines in selected claims repeat the same service,1
+245,4218,Repeated service pattern,Moderate,Multiple lines in selected claims repeat the same service,1
+246,9925,Repeated service pattern,Moderate,Multiple lines in selected claims repeat the same service,1
+247,16109,Repeated service pattern,Moderate,Multiple lines in selected claims repeat the same service,1
+248,20038,Repeated service pattern,Moderate,Multiple lines in selected claims repeat the same service,1
+249,18995,Repeated service pattern,Moderate,Multiple lines in selected claims repeat the same service,1
+250,3827,Repeated service pattern,Moderate,Multiple lines in selected claims repeat the same service,1
+251,17879,Repeated service pattern,Moderate,Multiple lines in selected claims repeat the same service,1
+252,14614,Repeated service pattern,Moderate,Multiple lines in selected claims repeat the same service,1
+253,6793,Repeated service pattern,Moderate,Multiple lines in selected claims repeat the same service,1
+254,4170,Repeated service pattern,Moderate,Multiple lines in selected claims repeat the same service,1
+255,16465,Repeated service pattern,Moderate,Multiple lines in selected claims repeat the same service,1
+256,22680,Repeated service pattern,Moderate,Multiple lines in selected claims repeat the same service,1
+257,17030,Repeated service pattern,Moderate,Multiple lines in selected claims repeat the same service,1
+258,18027,Repeated service pattern,Moderate,Multiple lines in selected claims repeat the same service,1
+259,502,Repeated service pattern,Moderate,Multiple lines in selected claims repeat the same service,1
+260,18830,Repeated service pattern,Moderate,Multiple lines in selected claims repeat the same service,1
+261,24378,Repeated service pattern,Moderate,Multiple lines in selected claims repeat the same service,1
+262,10417,Repeated service pattern,Moderate,Multiple lines in selected claims repeat the same service,1
+263,24866,Repeated service pattern,Moderate,Multiple lines in selected claims repeat the same service,1
+264,16688,Repeated service pattern,Moderate,Multiple lines in selected claims repeat the same service,1
+265,19592,Repeated service pattern,Moderate,Multiple lines in selected claims repeat the same service,1
+266,10872,Repeated service pattern,Moderate,Multiple lines in selected claims repeat the same service,1
+267,15443,Repeated service pattern,Moderate,Multiple lines in selected claims repeat the same service,1
+268,5142,Repeated service pattern,Moderate,Multiple lines in selected claims repeat the same service,1
+269,13708,Repeated service pattern,Moderate,Multiple lines in selected claims repeat the same service,1
+270,17792,Repeated service pattern,Moderate,Multiple lines in selected claims repeat the same service,1
+271,10038,Repeated service pattern,Moderate,Multiple lines in selected claims repeat the same service,1
+272,12584,Repeated service pattern,Moderate,Multiple lines in selected claims repeat the same service,1
+273,672,Repeated service pattern,Moderate,Multiple lines in selected claims repeat the same service,1
+274,11847,Repeated service pattern,Moderate,Multiple lines in selected claims repeat the same service,1
+275,9941,Repeated service pattern,Moderate,Multiple lines in selected claims repeat the same service,1
+276,13750,Repeated service pattern,Moderate,Multiple lines in selected claims repeat the same service,1
+277,8591,Repeated service pattern,Moderate,Multiple lines in selected claims repeat the same service,1
+278,15408,Repeated service pattern,Moderate,Multiple lines in selected claims repeat the same service,1
+279,18167,Repeated service pattern,Moderate,Multiple lines in selected claims repeat the same service,1
+280,12538,Repeated service pattern,Moderate,Multiple lines in selected claims repeat the same service,1
+281,21705,Repeated service pattern,Moderate,Multiple lines in selected claims repeat the same service,1
+282,16141,Repeated service pattern,Moderate,Multiple lines in selected claims repeat the same service,1
+283,16413,Repeated service pattern,Moderate,Multiple lines in selected claims repeat the same service,1
+284,4224,Repeated service pattern,Moderate,Multiple lines in selected claims repeat the same service,1
+285,4679,Repeated service pattern,Moderate,Multiple lines in selected claims repeat the same service,1
+286,9481,Repeated service pattern,Moderate,Multiple lines in selected claims repeat the same service,1
+287,10807,Repeated service pattern,Moderate,Multiple lines in selected claims repeat the same service,1
+288,1040,Repeated service pattern,Moderate,Multiple lines in selected claims repeat the same service,1
+289,22804,Repeated service pattern,Moderate,Multiple lines in selected claims repeat the same service,1
+290,5859,Repeated service pattern,Moderate,Multiple lines in selected claims repeat the same service,1
+291,14936,Repeated service pattern,Moderate,Multiple lines in selected claims repeat the same service,1
+292,7504,Repeated service pattern,Moderate,Multiple lines in selected claims repeat the same service,1
+293,14154,Repeated service pattern,Moderate,Multiple lines in selected claims repeat the same service,1
+294,3154,Repeated service pattern,Moderate,Multiple lines in selected claims repeat the same service,1
+295,6710,Repeated service pattern,Moderate,Multiple lines in selected claims repeat the same service,1
+296,20505,Repeated service pattern,Moderate,Multiple lines in selected claims repeat the same service,1
+297,1753,Repeated service pattern,Moderate,Multiple lines in selected claims repeat the same service,1
+298,1110,Repeated service pattern,Moderate,Multiple lines in selected claims repeat the same service,1
+299,18362,Repeated service pattern,Moderate,Multiple lines in selected claims repeat the same service,1
+300,14808,Repeated service pattern,Moderate,Multiple lines in selected claims repeat the same service,1
+301,12211,Repeated service pattern,Moderate,Multiple lines in selected claims repeat the same service,1
+302,9150,Repeated service pattern,Moderate,Multiple lines in selected claims repeat the same service,1
+303,16648,Repeated service pattern,Moderate,Multiple lines in selected claims repeat the same service,1
+304,14120,Repeated service pattern,Moderate,Multiple lines in selected claims repeat the same service,1
+305,16070,Repeated service pattern,Moderate,Multiple lines in selected claims repeat the same service,1
+306,4172,Repeated service pattern,Moderate,Multiple lines in selected claims repeat the same service,1
+307,4609,Repeated service pattern,Moderate,Multiple lines in selected claims repeat the same service,1
+308,3941,Repeated service pattern,Moderate,Multiple lines in selected claims repeat the same service,1
+309,12597,Repeated service pattern,Moderate,Multiple lines in selected claims repeat the same service,1
+310,24480,Repeated service pattern,Moderate,Multiple lines in selected claims repeat the same service,1
+311,21105,Repeated service pattern,Moderate,Multiple lines in selected claims repeat the same service,1
+312,22625,Repeated service pattern,Moderate,Multiple lines in selected claims repeat the same service,1
+313,14896,Repeated service pattern,Moderate,Multiple lines in selected claims repeat the same service,1
+314,8060,Repeated service pattern,Moderate,Multiple lines in selected claims repeat the same service,1
+315,20868,Repeated service pattern,Moderate,Multiple lines in selected claims repeat the same service,1
+316,21539,Repeated service pattern,Moderate,Multiple lines in selected claims repeat the same service,1
+317,1607,Repeated service pattern,Moderate,Multiple lines in selected claims repeat the same service,1
+318,21195,Repeated service pattern,Moderate,Multiple lines in selected claims repeat the same service,1
+319,19187,Repeated service pattern,Moderate,Multiple lines in selected claims repeat the same service,1
+320,3668,Repeated service pattern,Moderate,Multiple lines in selected claims repeat the same service,1
+321,16001,Provider concentration pattern,Moderate,Selected claims assigned to a patient's previously used provider,1
+322,3146,Provider concentration pattern,Moderate,Selected claims assigned to a patient's previously used provider,1
+323,19542,Provider concentration pattern,Moderate,Selected claims assigned to a patient's previously used provider,1
+324,19208,Provider concentration pattern,Moderate,Selected claims assigned to a patient's previously used provider,1
+325,13942,Provider concentration pattern,Moderate,Selected claims assigned to a patient's previously used provider,1
+326,13977,Provider concentration pattern,Moderate,Selected claims assigned to a patient's previously used provider,1
+327,24037,Provider concentration pattern,Moderate,Selected claims assigned to a patient's previously used provider,1
+328,8510,Provider concentration pattern,Moderate,Selected claims assigned to a patient's previously used provider,1
+329,7302,Provider concentration pattern,Moderate,Selected claims assigned to a patient's previously used provider,1
+330,23039,Provider concentration pattern,Moderate,Selected claims assigned to a patient's previously used provider,1
+331,20933,Provider concentration pattern,Moderate,Selected claims assigned to a patient's previously used provider,1
+332,6092,Provider concentration pattern,Moderate,Selected claims assigned to a patient's previously used provider,1
+333,12941,Provider concentration pattern,Moderate,Selected claims assigned to a patient's previously used provider,1
+334,591,Provider concentration pattern,Moderate,Selected claims assigned to a patient's previously used provider,1
+335,13266,Provider concentration pattern,Moderate,Selected claims assigned to a patient's previously used provider,1
+336,13556,Provider concentration pattern,Moderate,Selected claims assigned to a patient's previously used provider,1
+337,5123,Provider concentration pattern,Moderate,Selected claims assigned to a patient's previously used provider,1
+338,3055,Provider concentration pattern,Moderate,Selected claims assigned to a patient's previously used provider,1
+339,17938,Provider concentration pattern,Moderate,Selected claims assigned to a patient's previously used provider,1
+340,14745,Provider concentration pattern,Moderate,Selected claims assigned to a patient's previously used provider,1
+341,15982,Provider concentration pattern,Moderate,Selected claims assigned to a patient's previously used provider,1
+342,4747,Provider concentration pattern,Moderate,Selected claims assigned to a patient's previously used provider,1
+343,12103,Provider concentration pattern,Moderate,Selected claims assigned to a patient's previously used provider,1
+344,286,Provider concentration pattern,Moderate,Selected claims assigned to a patient's previously used provider,1
+345,23902,Provider concentration pattern,Moderate,Selected claims assigned to a patient's previously used provider,1
+346,10750,Provider concentration pattern,Moderate,Selected claims assigned to a patient's previously used provider,1
+347,10173,Provider concentration pattern,Moderate,Selected claims assigned to a patient's previously used provider,1
+348,9231,Provider concentration pattern,Moderate,Selected claims assigned to a patient's previously used provider,1
+349,5360,Provider concentration pattern,Moderate,Selected claims assigned to a patient's previously used provider,1
+350,14779,Provider concentration pattern,Moderate,Selected claims assigned to a patient's previously used provider,1
+351,13748,Provider concentration pattern,Moderate,Selected claims assigned to a patient's previously used provider,1
+352,10248,Provider concentration pattern,Moderate,Selected claims assigned to a patient's previously used provider,1
+353,14092,Provider concentration pattern,Moderate,Selected claims assigned to a patient's previously used provider,1
+354,21204,Provider concentration pattern,Moderate,Selected claims assigned to a patient's previously used provider,1
+355,10072,Provider concentration pattern,Moderate,Selected claims assigned to a patient's previously used provider,1
+356,5461,Provider concentration pattern,Moderate,Selected claims assigned to a patient's previously used provider,1
+357,12472,Provider concentration pattern,Moderate,Selected claims assigned to a patient's previously used provider,1
+358,7996,Provider concentration pattern,Moderate,Selected claims assigned to a patient's previously used provider,1
+359,20327,Provider concentration pattern,Moderate,Selected claims assigned to a patient's previously used provider,1
+360,13876,Provider concentration pattern,Moderate,Selected claims assigned to a patient's previously used provider,1
+361,10802,Provider concentration pattern,Moderate,Selected claims assigned to a patient's previously used provider,1
+362,13507,Provider concentration pattern,Moderate,Selected claims assigned to a patient's previously used provider,1
+363,2670,Provider concentration pattern,Moderate,Selected claims assigned to a patient's previously used provider,1
+364,21273,Provider concentration pattern,Moderate,Selected claims assigned to a patient's previously used provider,1
+365,5789,Provider concentration pattern,Moderate,Selected claims assigned to a patient's previously used provider,1
+366,1814,Provider concentration pattern,Moderate,Selected claims assigned to a patient's previously used provider,1
+367,2459,Provider concentration pattern,Moderate,Selected claims assigned to a patient's previously used provider,1
+368,5501,Provider concentration pattern,Moderate,Selected claims assigned to a patient's previously used provider,1
+369,11673,Provider concentration pattern,Moderate,Selected claims assigned to a patient's previously used provider,1
+370,7316,Provider concentration pattern,Moderate,Selected claims assigned to a patient's previously used provider,1
+371,16530,Provider concentration pattern,Moderate,Selected claims assigned to a patient's previously used provider,1
+372,9418,Provider concentration pattern,Moderate,Selected claims assigned to a patient's previously used provider,1
+373,16317,Provider concentration pattern,Moderate,Selected claims assigned to a patient's previously used provider,1
+374,11242,Provider concentration pattern,Moderate,Selected claims assigned to a patient's previously used provider,1
+375,6440,Provider concentration pattern,Moderate,Selected claims assigned to a patient's previously used provider,1
+376,13456,Provider concentration pattern,Moderate,Selected claims assigned to a patient's previously used provider,1
+377,9673,Provider concentration pattern,Moderate,Selected claims assigned to a patient's previously used provider,1
+378,24286,Provider concentration pattern,Moderate,Selected claims assigned to a patient's previously used provider,1
+379,2667,Provider concentration pattern,Moderate,Selected claims assigned to a patient's previously used provider,1
+380,8812,Provider concentration pattern,Moderate,Selected claims assigned to a patient's previously used provider,1
+381,395,Provider concentration pattern,Moderate,Selected claims assigned to a patient's previously used provider,1
+382,510,Provider concentration pattern,Moderate,Selected claims assigned to a patient's previously used provider,1
+383,18949,Provider concentration pattern,Moderate,Selected claims assigned to a patient's previously used provider,1
+384,3129,Provider concentration pattern,Moderate,Selected claims assigned to a patient's previously used provider,1
+385,18781,Provider concentration pattern,Moderate,Selected claims assigned to a patient's previously used provider,1
+386,11374,Provider concentration pattern,Moderate,Selected claims assigned to a patient's previously used provider,1
+387,1585,Provider concentration pattern,Moderate,Selected claims assigned to a patient's previously used provider,1
+388,15367,Provider concentration pattern,Moderate,Selected claims assigned to a patient's previously used provider,1
+389,16202,Provider concentration pattern,Moderate,Selected claims assigned to a patient's previously used provider,1
+390,9195,Provider concentration pattern,Moderate,Selected claims assigned to a patient's previously used provider,1
+391,13668,Provider concentration pattern,Moderate,Selected claims assigned to a patient's previously used provider,1
+392,20464,Provider concentration pattern,Moderate,Selected claims assigned to a patient's previously used provider,1
+393,10588,Provider concentration pattern,Moderate,Selected claims assigned to a patient's previously used provider,1
+394,11451,Provider concentration pattern,Moderate,Selected claims assigned to a patient's previously used provider,1
+395,19160,Provider concentration pattern,Moderate,Selected claims assigned to a patient's previously used provider,1
+396,2426,Provider concentration pattern,Moderate,Selected claims assigned to a patient's previously used provider,1
+397,16771,Provider concentration pattern,Moderate,Selected claims assigned to a patient's previously used provider,1
+398,21699,Provider concentration pattern,Moderate,Selected claims assigned to a patient's previously used provider,1
+399,15146,Provider concentration pattern,Moderate,Selected claims assigned to a patient's previously used provider,1
+400,362,Provider concentration pattern,Moderate,Selected claims assigned to a patient's previously used provider,1
+401,12516,Temporal expenditure spike,Moderate,Selected claim service-line amounts increased by a controlled factor,1
+402,24577,Temporal expenditure spike,Moderate,Selected claim service-line amounts increased by a controlled factor,1
+403,22393,Temporal expenditure spike,Moderate,Selected claim service-line amounts increased by a controlled factor,1
+404,12125,Temporal expenditure spike,Moderate,Selected claim service-line amounts increased by a controlled factor,1
+405,4962,Temporal expenditure spike,Moderate,Selected claim service-line amounts increased by a controlled factor,1
+406,12825,Temporal expenditure spike,Moderate,Selected claim service-line amounts increased by a controlled factor,1
+407,8760,Temporal expenditure spike,Moderate,Selected claim service-line amounts increased by a controlled factor,1
+408,19322,Temporal expenditure spike,Moderate,Selected claim service-line amounts increased by a controlled factor,1
+409,3402,Temporal expenditure spike,Moderate,Selected claim service-line amounts increased by a controlled factor,1
+410,8176,Temporal expenditure spike,Moderate,Selected claim service-line amounts increased by a controlled factor,1
+411,15203,Temporal expenditure spike,Moderate,Selected claim service-line amounts increased by a controlled factor,1
+412,23015,Temporal expenditure spike,Moderate,Selected claim service-line amounts increased by a controlled factor,1
+413,22847,Temporal expenditure spike,Moderate,Selected claim service-line amounts increased by a controlled factor,1
+414,4113,Temporal expenditure spike,Moderate,Selected claim service-line amounts increased by a controlled factor,1
+415,773,Temporal expenditure spike,Moderate,Selected claim service-line amounts increased by a controlled factor,1
+416,187,Temporal expenditure spike,Moderate,Selected claim service-line amounts increased by a controlled factor,1
+417,11443,Temporal expenditure spike,Moderate,Selected claim service-line amounts increased by a controlled factor,1
+418,252,Temporal expenditure spike,Moderate,Selected claim service-line amounts increased by a controlled factor,1
+419,9932,Temporal expenditure spike,Moderate,Selected claim service-line amounts increased by a controlled factor,1
+420,23018,Temporal expenditure spike,Moderate,Selected claim service-line amounts increased by a controlled factor,1
+421,24649,Temporal expenditure spike,Moderate,Selected claim service-line amounts increased by a controlled factor,1
+422,23319,Temporal expenditure spike,Moderate,Selected claim service-line amounts increased by a controlled factor,1
+423,15426,Temporal expenditure spike,Moderate,Selected claim service-line amounts increased by a controlled factor,1
+424,16235,Temporal expenditure spike,Moderate,Selected claim service-line amounts increased by a controlled factor,1
+425,16693,Temporal expenditure spike,Moderate,Selected claim service-line amounts increased by a controlled factor,1
+426,18683,Temporal expenditure spike,Moderate,Selected claim service-line amounts increased by a controlled factor,1
+427,12475,Temporal expenditure spike,Moderate,Selected claim service-line amounts increased by a controlled factor,1
+428,23522,Temporal expenditure spike,Moderate,Selected claim service-line amounts increased by a controlled factor,1
+429,18608,Temporal expenditure spike,Moderate,Selected claim service-line amounts increased by a controlled factor,1
+430,10860,Temporal expenditure spike,Moderate,Selected claim service-line amounts increased by a controlled factor,1
+431,419,Temporal expenditure spike,Moderate,Selected claim service-line amounts increased by a controlled factor,1
+432,6255,Temporal expenditure spike,Moderate,Selected claim service-line amounts increased by a controlled factor,1
+433,14398,Temporal expenditure spike,Moderate,Selected claim service-line amounts increased by a controlled factor,1
+434,8318,Temporal expenditure spike,Moderate,Selected claim service-line amounts increased by a controlled factor,1
+435,11648,Temporal expenditure spike,Moderate,Selected claim service-line amounts increased by a controlled factor,1
+436,2485,Temporal expenditure spike,Moderate,Selected claim service-line amounts increased by a controlled factor,1
+437,22176,Temporal expenditure spike,Moderate,Selected claim service-line amounts increased by a controlled factor,1
+438,21306,Temporal expenditure spike,Moderate,Selected claim service-line amounts increased by a controlled factor,1
+439,22324,Temporal expenditure spike,Moderate,Selected claim service-line amounts increased by a controlled factor,1
+440,17917,Temporal expenditure spike,Moderate,Selected claim service-line amounts increased by a controlled factor,1
+441,13870,Temporal expenditure spike,Moderate,Selected claim service-line amounts increased by a controlled factor,1
+442,22403,Temporal expenditure spike,Moderate,Selected claim service-line amounts increased by a controlled factor,1
+443,14958,Temporal expenditure spike,Moderate,Selected claim service-line amounts increased by a controlled factor,1
+444,24446,Temporal expenditure spike,Moderate,Selected claim service-line amounts increased by a controlled factor,1
+445,6382,Temporal expenditure spike,Moderate,Selected claim service-line amounts increased by a controlled factor,1
+446,3894,Temporal expenditure spike,Moderate,Selected claim service-line amounts increased by a controlled factor,1
+447,23106,Temporal expenditure spike,Moderate,Selected claim service-line amounts increased by a controlled factor,1
+448,18492,Temporal expenditure spike,Moderate,Selected claim service-line amounts increased by a controlled factor,1
+449,15096,Temporal expenditure spike,Moderate,Selected claim service-line amounts increased by a controlled factor,1
+450,10525,Temporal expenditure spike,Moderate,Selected claim service-line amounts increased by a controlled factor,1
+451,23985,Temporal expenditure spike,Moderate,Selected claim service-line amounts increased by a controlled factor,1
+452,14475,Temporal expenditure spike,Moderate,Selected claim service-line amounts increased by a controlled factor,1
+453,24909,Temporal expenditure spike,Moderate,Selected claim service-line amounts increased by a controlled factor,1
+454,10359,Temporal expenditure spike,Moderate,Selected claim service-line amounts increased by a controlled factor,1
+455,18127,Temporal expenditure spike,Moderate,Selected claim service-line amounts increased by a controlled factor,1
+456,6114,Temporal expenditure spike,Moderate,Selected claim service-line amounts increased by a controlled factor,1
+457,18410,Temporal expenditure spike,Moderate,Selected claim service-line amounts increased by a controlled factor,1
+458,17649,Temporal expenditure spike,Moderate,Selected claim service-line amounts increased by a controlled factor,1
+459,6802,Temporal expenditure spike,Moderate,Selected claim service-line amounts increased by a controlled factor,1
+460,23827,Temporal expenditure spike,Moderate,Selected claim service-line amounts increased by a controlled factor,1
+461,3021,Temporal expenditure spike,Moderate,Selected claim service-line amounts increased by a controlled factor,1
+462,4734,Temporal expenditure spike,Moderate,Selected claim service-line amounts increased by a controlled factor,1
+463,11104,Temporal expenditure spike,Moderate,Selected claim service-line amounts increased by a controlled factor,1
+464,7949,Temporal expenditure spike,Moderate,Selected claim service-line amounts increased by a controlled factor,1
+465,17172,Temporal expenditure spike,Moderate,Selected claim service-line amounts increased by a controlled factor,1
+466,23966,Temporal expenditure spike,Moderate,Selected claim service-line amounts increased by a controlled factor,1
+467,18716,Temporal expenditure spike,Moderate,Selected claim service-line amounts increased by a controlled factor,1
+468,21714,Temporal expenditure spike,Moderate,Selected claim service-line amounts increased by a controlled factor,1
+469,6613,Temporal expenditure spike,Moderate,Selected claim service-line amounts increased by a controlled factor,1
+470,22491,Temporal expenditure spike,Moderate,Selected claim service-line amounts increased by a controlled factor,1
+471,8237,Temporal expenditure spike,Moderate,Selected claim service-line amounts increased by a controlled factor,1
+472,6178,Temporal expenditure spike,Moderate,Selected claim service-line amounts increased by a controlled factor,1
+473,23648,Temporal expenditure spike,Moderate,Selected claim service-line amounts increased by a controlled factor,1
+474,5894,Temporal expenditure spike,Moderate,Selected claim service-line amounts increased by a controlled factor,1
+475,6604,Temporal expenditure spike,Moderate,Selected claim service-line amounts increased by a controlled factor,1
+476,6296,Temporal expenditure spike,Moderate,Selected claim service-line amounts increased by a controlled factor,1
+477,12277,Temporal expenditure spike,Moderate,Selected claim service-line amounts increased by a controlled factor,1
+478,15370,Temporal expenditure spike,Moderate,Selected claim service-line amounts increased by a controlled factor,1
+479,12857,Temporal expenditure spike,Moderate,Selected claim service-line amounts increased by a controlled factor,1
+480,10062,Temporal expenditure spike,Moderate,Selected claim service-line amounts increased by a controlled factor,1
+481,744,Duplicate-like claim pattern,Moderate,Selected claims partially match earlier same-patient provider/date/service patterns,1
+482,15765,Duplicate-like claim pattern,Moderate,Selected claims partially match earlier same-patient provider/date/service patterns,1
+483,18255,Duplicate-like claim pattern,Moderate,Selected claims partially match earlier same-patient provider/date/service patterns,1
+484,5253,Duplicate-like claim pattern,Moderate,Selected claims partially match earlier same-patient provider/date/service patterns,1
+485,739,Duplicate-like claim pattern,Moderate,Selected claims partially match earlier same-patient provider/date/service patterns,1
+486,19378,Duplicate-like claim pattern,Moderate,Selected claims partially match earlier same-patient provider/date/service patterns,1
+487,14560,Duplicate-like claim pattern,Moderate,Selected claims partially match earlier same-patient provider/date/service patterns,1
+488,708,Duplicate-like claim pattern,Moderate,Selected claims partially match earlier same-patient provider/date/service patterns,1
+489,8871,Duplicate-like claim pattern,Moderate,Selected claims partially match earlier same-patient provider/date/service patterns,1
+490,12741,Duplicate-like claim pattern,Moderate,Selected claims partially match earlier same-patient provider/date/service patterns,1
+491,23739,Duplicate-like claim pattern,Moderate,Selected claims partially match earlier same-patient provider/date/service patterns,1
+492,6946,Duplicate-like claim pattern,Moderate,Selected claims partially match earlier same-patient provider/date/service patterns,1
+493,15266,Duplicate-like claim pattern,Moderate,Selected claims partially match earlier same-patient provider/date/service patterns,1
+494,7055,Duplicate-like claim pattern,Moderate,Selected claims partially match earlier same-patient provider/date/service patterns,1
+495,8734,Duplicate-like claim pattern,Moderate,Selected claims partially match earlier same-patient provider/date/service patterns,1
+496,5299,Duplicate-like claim pattern,Moderate,Selected claims partially match earlier same-patient provider/date/service patterns,1
+497,4450,Duplicate-like claim pattern,Moderate,Selected claims partially match earlier same-patient provider/date/service patterns,1
+498,23701,Duplicate-like claim pattern,Moderate,Selected claims partially match earlier same-patient provider/date/service patterns,1
+499,17196,Duplicate-like claim pattern,Moderate,Selected claims partially match earlier same-patient provider/date/service patterns,1
+500,6023,Duplicate-like claim pattern,Moderate,Selected claims partially match earlier same-patient provider/date/service patterns,1
+501,14828,Duplicate-like claim pattern,Moderate,Selected claims partially match earlier same-patient provider/date/service patterns,1
+502,9419,Duplicate-like claim pattern,Moderate,Selected claims partially match earlier same-patient provider/date/service patterns,1
+503,122,Duplicate-like claim pattern,Moderate,Selected claims partially match earlier same-patient provider/date/service patterns,1
+504,2496,Duplicate-like claim pattern,Moderate,Selected claims partially match earlier same-patient provider/date/service patterns,1
+505,20728,Duplicate-like claim pattern,Moderate,Selected claims partially match earlier same-patient provider/date/service patterns,1
+506,8589,Duplicate-like claim pattern,Moderate,Selected claims partially match earlier same-patient provider/date/service patterns,1
+507,19001,Duplicate-like claim pattern,Moderate,Selected claims partially match earlier same-patient provider/date/service patterns,1
+508,16534,Duplicate-like claim pattern,Moderate,Selected claims partially match earlier same-patient provider/date/service patterns,1
+509,23132,Duplicate-like claim pattern,Moderate,Selected claims partially match earlier same-patient provider/date/service patterns,1
+510,14498,Duplicate-like claim pattern,Moderate,Selected claims partially match earlier same-patient provider/date/service patterns,1
+511,20955,Duplicate-like claim pattern,Moderate,Selected claims partially match earlier same-patient provider/date/service patterns,1
+512,20755,Duplicate-like claim pattern,Moderate,Selected claims partially match earlier same-patient provider/date/service patterns,1
+513,9004,Duplicate-like claim pattern,Moderate,Selected claims partially match earlier same-patient provider/date/service patterns,1
+514,10817,Duplicate-like claim pattern,Moderate,Selected claims partially match earlier same-patient provider/date/service patterns,1
+515,18341,Duplicate-like claim pattern,Moderate,Selected claims partially match earlier same-patient provider/date/service patterns,1
+516,23686,Duplicate-like claim pattern,Moderate,Selected claims partially match earlier same-patient provider/date/service patterns,1
+517,9002,Duplicate-like claim pattern,Moderate,Selected claims partially match earlier same-patient provider/date/service patterns,1
+518,9905,Duplicate-like claim pattern,Moderate,Selected claims partially match earlier same-patient provider/date/service patterns,1
+519,6155,Duplicate-like claim pattern,Moderate,Selected claims partially match earlier same-patient provider/date/service patterns,1
+520,3227,Duplicate-like claim pattern,Moderate,Selected claims partially match earlier same-patient provider/date/service patterns,1
+521,24710,Duplicate-like claim pattern,Moderate,Selected claims partially match earlier same-patient provider/date/service patterns,1
+522,9073,Duplicate-like claim pattern,Moderate,Selected claims partially match earlier same-patient provider/date/service patterns,1
+523,23511,Duplicate-like claim pattern,Moderate,Selected claims partially match earlier same-patient provider/date/service patterns,1
+524,5234,Duplicate-like claim pattern,Moderate,Selected claims partially match earlier same-patient provider/date/service patterns,1
+525,21913,Duplicate-like claim pattern,Moderate,Selected claims partially match earlier same-patient provider/date/service patterns,1
+526,20500,Duplicate-like claim pattern,Moderate,Selected claims partially match earlier same-patient provider/date/service patterns,1
+527,14514,Duplicate-like claim pattern,Moderate,Selected claims partially match earlier same-patient provider/date/service patterns,1
+528,9993,Duplicate-like claim pattern,Moderate,Selected claims partially match earlier same-patient provider/date/service patterns,1
+529,14233,Duplicate-like claim pattern,Moderate,Selected claims partially match earlier same-patient provider/date/service patterns,1
+530,21531,Duplicate-like claim pattern,Moderate,Selected claims partially match earlier same-patient provider/date/service patterns,1

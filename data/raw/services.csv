@@ -1,0 +1,13 @@
+service_id,service_code,service_name,service_category,standard_cost
+1,S001,General consultation,Consultation,800.0
+2,S002,Specialist consultation,Consultation,1500.0
+3,S003,Blood test,Laboratory,900.0
+4,S004,Urine test,Laboratory,450.0
+5,S005,X-ray,Imaging,1200.0
+6,S006,MRI,Imaging,8500.0
+7,S007,CT scan,Imaging,6000.0
+8,S008,General admission,Hospitalization,18000.0
+9,S009,Surgery,Hospitalization,45000.0
+10,S010,Pharmacy,Medication,1600.0
+11,S011,Physiotherapy,Rehabilitation,700.0
+12,S012,Preventive screening,Preventive care,2200.0

@@ -1,0 +1,101 @@
+provider_id,provider_code,provider_name,provider_type,city,state,provider_tier
+1,PR0001,Ahmedabad Clinic 001,Clinic,Ahmedabad,Gujarat,Tier 2
+2,PR0002,Jaipur Hospital 002,Hospital,Jaipur,Rajasthan,Tier 2
+3,PR0003,Kolkata Diagnostic Centre 003,Diagnostic Centre,Kolkata,West Bengal,Tier 1
+4,PR0004,Chennai Clinic 004,Clinic,Chennai,Tamil Nadu,Tier 2
+5,PR0005,Pune Hospital 005,Hospital,Pune,Maharashtra,Tier 3
+6,PR0006,Pune Diagnostic Centre 006,Diagnostic Centre,Pune,Maharashtra,Tier 2
+7,PR0007,Bhopal Clinic 007,Clinic,Bhopal,Madhya Pradesh,Tier 1
+8,PR0008,Pune Hospital 008,Hospital,Pune,Maharashtra,Tier 2
+9,PR0009,Lucknow Clinic 009,Clinic,Lucknow,Uttar Pradesh,Tier 3
+10,PR0010,Kochi Hospital 010,Hospital,Kochi,Kerala,Tier 3
+11,PR0011,Delhi Clinic 011,Clinic,Delhi,Delhi,Tier 2
+12,PR0012,Jaipur Hospital 012,Hospital,Jaipur,Rajasthan,Tier 1
+13,PR0013,Jaipur Hospital 013,Hospital,Jaipur,Rajasthan,Tier 2
+14,PR0014,Jaipur Clinic 014,Clinic,Jaipur,Rajasthan,Tier 1
+15,PR0015,Jaipur Clinic 015,Clinic,Jaipur,Rajasthan,Tier 1
+16,PR0016,Delhi Hospital 016,Hospital,Delhi,Delhi,Tier 3
+17,PR0017,Bengaluru Clinic 017,Clinic,Bengaluru,Karnataka,Tier 1
+18,PR0018,Chennai Hospital 018,Hospital,Chennai,Tamil Nadu,Tier 2
+19,PR0019,Lucknow Clinic 019,Clinic,Lucknow,Uttar Pradesh,Tier 2
+20,PR0020,Hyderabad Hospital 020,Hospital,Hyderabad,Telangana,Tier 3
+21,PR0021,Mumbai Clinic 021,Clinic,Mumbai,Maharashtra,Tier 2
+22,PR0022,Mumbai Hospital 022,Hospital,Mumbai,Maharashtra,Tier 3
+23,PR0023,Chennai Clinic 023,Clinic,Chennai,Tamil Nadu,Tier 3
+24,PR0024,Lucknow Hospital 024,Hospital,Lucknow,Uttar Pradesh,Tier 2
+25,PR0025,Kolkata Clinic 025,Clinic,Kolkata,West Bengal,Tier 1
+26,PR0026,Chennai Diagnostic Centre 026,Diagnostic Centre,Chennai,Tamil Nadu,Tier 2
+27,PR0027,Ahmedabad Diagnostic Centre 027,Diagnostic Centre,Ahmedabad,Gujarat,Tier 2
+28,PR0028,Bhopal Clinic 028,Clinic,Bhopal,Madhya Pradesh,Tier 2
+29,PR0029,Pune Hospital 029,Hospital,Pune,Maharashtra,Tier 3
+30,PR0030,Jaipur Hospital 030,Hospital,Jaipur,Rajasthan,Tier 1
+31,PR0031,Lucknow Hospital 031,Hospital,Lucknow,Uttar Pradesh,Tier 3
+32,PR0032,Bhopal Clinic 032,Clinic,Bhopal,Madhya Pradesh,Tier 3
+33,PR0033,Mumbai Hospital 033,Hospital,Mumbai,Maharashtra,Tier 1
+34,PR0034,Delhi Hospital 034,Hospital,Delhi,Delhi,Tier 3
+35,PR0035,Kolkata Clinic 035,Clinic,Kolkata,West Bengal,Tier 2
+36,PR0036,Chennai Diagnostic Centre 036,Diagnostic Centre,Chennai,Tamil Nadu,Tier 2
+37,PR0037,Lucknow Diagnostic Centre 037,Diagnostic Centre,Lucknow,Uttar Pradesh,Tier 1
+38,PR0038,Hyderabad Clinic 038,Clinic,Hyderabad,Telangana,Tier 3
+39,PR0039,Bengaluru Hospital 039,Hospital,Bengaluru,Karnataka,Tier 2
+40,PR0040,Lucknow Clinic 040,Clinic,Lucknow,Uttar Pradesh,Tier 3
+41,PR0041,Lucknow Clinic 041,Clinic,Lucknow,Uttar Pradesh,Tier 1
+42,PR0042,Hyderabad Clinic 042,Clinic,Hyderabad,Telangana,Tier 3
+43,PR0043,Hyderabad Diagnostic Centre 043,Diagnostic Centre,Hyderabad,Telangana,Tier 1
+44,PR0044,Delhi Diagnostic Centre 044,Diagnostic Centre,Delhi,Delhi,Tier 1
+45,PR0045,Kochi Clinic 045,Clinic,Kochi,Kerala,Tier 2
+46,PR0046,Chennai Diagnostic Centre 046,Diagnostic Centre,Chennai,Tamil Nadu,Tier 2
+47,PR0047,Lucknow Hospital 047,Hospital,Lucknow,Uttar Pradesh,Tier 3
+48,PR0048,Bhopal Clinic 048,Clinic,Bhopal,Madhya Pradesh,Tier 3
+49,PR0049,Ahmedabad Hospital 049,Hospital,Ahmedabad,Gujarat,Tier 1
+50,PR0050,Chennai Clinic 050,Clinic,Chennai,Tamil Nadu,Tier 1
+51,PR0051,Lucknow Hospital 051,Hospital,Lucknow,Uttar Pradesh,Tier 2
+52,PR0052,Pune Hospital 052,Hospital,Pune,Maharashtra,Tier 3
+53,PR0053,Ahmedabad Hospital 053,Hospital,Ahmedabad,Gujarat,Tier 3
+54,PR0054,Pune Clinic 054,Clinic,Pune,Maharashtra,Tier 1
+55,PR0055,Pune Hospital 055,Hospital,Pune,Maharashtra,Tier 1
+56,PR0056,Hyderabad Hospital 056,Hospital,Hyderabad,Telangana,Tier 2
+57,PR0057,Delhi Hospital 057,Hospital,Delhi,Delhi,Tier 3
+58,PR0058,Mumbai Clinic 058,Clinic,Mumbai,Maharashtra,Tier 3
+59,PR0059,Chennai Diagnostic Centre 059,Diagnostic Centre,Chennai,Tamil Nadu,Tier 2
+60,PR0060,Jaipur Diagnostic Centre 060,Diagnostic Centre,Jaipur,Rajasthan,Tier 3
+61,PR0061,Bengaluru Hospital 061,Hospital,Bengaluru,Karnataka,Tier 2
+62,PR0062,Jaipur Clinic 062,Clinic,Jaipur,Rajasthan,Tier 2
+63,PR0063,Pune Clinic 063,Clinic,Pune,Maharashtra,Tier 2
+64,PR0064,Bhopal Hospital 064,Hospital,Bhopal,Madhya Pradesh,Tier 1
+65,PR0065,Lucknow Clinic 065,Clinic,Lucknow,Uttar Pradesh,Tier 3
+66,PR0066,Bengaluru Clinic 066,Clinic,Bengaluru,Karnataka,Tier 2
+67,PR0067,Kochi Hospital 067,Hospital,Kochi,Kerala,Tier 3
+68,PR0068,Bhopal Diagnostic Centre 068,Diagnostic Centre,Bhopal,Madhya Pradesh,Tier 3
+69,PR0069,Kolkata Diagnostic Centre 069,Diagnostic Centre,Kolkata,West Bengal,Tier 1
+70,PR0070,Mumbai Hospital 070,Hospital,Mumbai,Maharashtra,Tier 3
+71,PR0071,Hyderabad Hospital 071,Hospital,Hyderabad,Telangana,Tier 2
+72,PR0072,Bhopal Clinic 072,Clinic,Bhopal,Madhya Pradesh,Tier 3
+73,PR0073,Ahmedabad Hospital 073,Hospital,Ahmedabad,Gujarat,Tier 2
+74,PR0074,Kochi Diagnostic Centre 074,Diagnostic Centre,Kochi,Kerala,Tier 3
+75,PR0075,Bhopal Clinic 075,Clinic,Bhopal,Madhya Pradesh,Tier 2
+76,PR0076,Mumbai Diagnostic Centre 076,Diagnostic Centre,Mumbai,Maharashtra,Tier 3
+77,PR0077,Jaipur Clinic 077,Clinic,Jaipur,Rajasthan,Tier 2
+78,PR0078,Kochi Diagnostic Centre 078,Diagnostic Centre,Kochi,Kerala,Tier 1
+79,PR0079,Ahmedabad Clinic 079,Clinic,Ahmedabad,Gujarat,Tier 2
+80,PR0080,Lucknow Clinic 080,Clinic,Lucknow,Uttar Pradesh,Tier 3
+81,PR0081,Mumbai Diagnostic Centre 081,Diagnostic Centre,Mumbai,Maharashtra,Tier 3
+82,PR0082,Pune Diagnostic Centre 082,Diagnostic Centre,Pune,Maharashtra,Tier 2
+83,PR0083,Delhi Clinic 083,Clinic,Delhi,Delhi,Tier 1
+84,PR0084,Delhi Clinic 084,Clinic,Delhi,Delhi,Tier 1
+85,PR0085,Chennai Hospital 085,Hospital,Chennai,Tamil Nadu,Tier 2
+86,PR0086,Mumbai Clinic 086,Clinic,Mumbai,Maharashtra,Tier 1
+87,PR0087,Delhi Hospital 087,Hospital,Delhi,Delhi,Tier 3
+88,PR0088,Delhi Clinic 088,Clinic,Delhi,Delhi,Tier 2
+89,PR0089,Kochi Diagnostic Centre 089,Diagnostic Centre,Kochi,Kerala,Tier 2
+90,PR0090,Lucknow Diagnostic Centre 090,Diagnostic Centre,Lucknow,Uttar Pradesh,Tier 2
+91,PR0091,Mumbai Clinic 091,Clinic,Mumbai,Maharashtra,Tier 2
+92,PR0092,Mumbai Diagnostic Centre 092,Diagnostic Centre,Mumbai,Maharashtra,Tier 1
+93,PR0093,Hyderabad Hospital 093,Hospital,Hyderabad,Telangana,Tier 1
+94,PR0094,Bengaluru Hospital 094,Hospital,Bengaluru,Karnataka,Tier 2
+95,PR0095,Kochi Hospital 095,Hospital,Kochi,Kerala,Tier 1
+96,PR0096,Pune Hospital 096,Hospital,Pune,Maharashtra,Tier 1
+97,PR0097,Ahmedabad Clinic 097,Clinic,Ahmedabad,Gujarat,Tier 1
+98,PR0098,Jaipur Clinic 098,Clinic,Jaipur,Rajasthan,Tier 2
+99,PR0099,Lucknow Hospital 099,Hospital,Lucknow,Uttar Pradesh,Tier 1
+100,PR0100,Bhopal Diagnostic Centre 100,Diagnostic Centre,Bhopal,Madhya Pradesh,Tier 2
