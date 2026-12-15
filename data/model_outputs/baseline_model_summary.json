@@ -1,0 +1,110 @@
+{
+  "random_seed": 42,
+  "cv_strategy": "5-fold StratifiedGroupKFold (groups=patient_id)",
+  "total_claims": 25000,
+  "positive_claims": 526,
+  "positive_rate": 0.02104,
+  "best_model_by_cv_pr_auc": "RandomForest",
+  "model_parameters": {
+    "DummyClassifier": "{'constant': None, 'random_state': 42, 'strategy': 'stratified'}",
+    "LogisticRegression": "{'C': 'deprecated', 'alpha': 1.0, 'class_weight': 'balanced', 'dual': 'deprecated', 'fit_intercept': True, 'intercept_scaling': 'deprecated', 'l1_ratio': 0.0, 'max_iter': 1000, 'random_state': 42, 'solver': 'auto', 'tol': 0.0001, 'verbose': 0, 'warm_start': False}",
+    "RandomForest": "{'bootstrap': True, 'categorical_features': None, 'ccp_alpha': 0.0, 'class_weight': 'balanced_subsample', 'criterion': 'gini', 'max_depth': None, 'max_features': 'sqrt', 'max_leaf_nodes': None, 'max_samples': None, 'min_impurity_decrease': 0.0, 'min_samples_leaf': 1, 'min_samples_split': 2, 'min_weight_fraction_leaf': 0.0, 'monotonic_cst': None, 'n_estimators': 200, 'n_jobs': 1, 'oob_score': False, 'random_state': 42, 'verbose': 0, 'warm_start': False}",
+    "HistGradientBoosting": "{'categorical_features': 'from_dtype', 'class_weight': 'balanced', 'early_stopping': 'auto', 'interaction_cst': None, 'l2_regularization': 0.0, 'learning_rate': 0.1, 'loss': 'log_loss', 'max_bins': 255, 'max_depth': None, 'max_features': 1.0, 'max_iter': 100, 'max_leaf_nodes': 31, 'min_samples_leaf': 20, 'monotonic_cst': None, 'n_iter_no_change': 10, 'random_state': 42, 'scoring': 'loss', 'tol': 1e-07, 'validation_fraction': 0.1, 'verbose': 0, 'warm_start': False}"
+  },
+  "cv_summary": [
+    {
+      "model": "RandomForest",
+      "train_pr_auc_mean": 1.0,
+      "val_pr_auc_mean": 0.41994907576988416,
+      "val_pr_auc_std": 0.07739289467822001,
+      "val_roc_auc_mean": 0.7278317044763347,
+      "val_roc_auc_std": 0.03595416160095437,
+      "val_precision_05_mean": 0.9873294346978557,
+      "val_recall_05_mean": 0.29473400431344354,
+      "val_f1_05_mean": 0.4520888319164544
+    },
+    {
+      "model": "HistGradientBoosting",
+      "train_pr_auc_mean": 0.5851263068311384,
+      "val_pr_auc_mean": 0.40662017737544137,
+      "val_pr_auc_std": 0.08887259687500733,
+      "val_roc_auc_mean": 0.7127743575735213,
+      "val_roc_auc_std": 0.04575628170285931,
+      "val_precision_05_mean": 0.14864922956244614,
+      "val_recall_05_mean": 0.4599388928828181,
+      "val_f1_05_mean": 0.2233919826066431
+    },
+    {
+      "model": "LogisticRegression",
+      "train_pr_auc_mean": 0.41682871140849365,
+      "val_pr_auc_mean": 0.4020363723376958,
+      "val_pr_auc_std": 0.07106063836311366,
+      "val_roc_auc_mean": 0.7019052704147798,
+      "val_roc_auc_std": 0.03266539588018333,
+      "val_precision_05_mean": 0.06418409342426148,
+      "val_recall_05_mean": 0.5228073328540618,
+      "val_f1_05_mean": 0.11430805337342942
+    },
+    {
+      "model": "DummyClassifier",
+      "train_pr_auc_mean": 0.021182517015040616,
+      "val_pr_auc_mean": 0.02118149315947645,
+      "val_pr_auc_std": 0.0006334098956091731,
+      "val_roc_auc_mean": 0.5003366642033084,
+      "val_roc_auc_std": 0.006208796867904038,
+      "val_precision_05_mean": 0.02192079207920792,
+      "val_recall_05_mean": 0.0207764198418404,
+      "val_f1_05_mean": 0.021331448097089666
+    }
+  ],
+  "oof_summary_at_0_5": [
+    {
+      "model": "RandomForest",
+      "oof_pr_auc": 0.4192031507440701,
+      "oof_roc_auc": 0.7270436524397274,
+      "oof_precision_05": 0.9872611464968153,
+      "oof_recall_05": 0.2946768060836502,
+      "oof_f1_05": 0.4538799414348463,
+      "tn": 24472,
+      "fp": 2,
+      "fn": 371,
+      "tp": 155
+    },
+    {
+      "model": "HistGradientBoosting",
+      "oof_pr_auc": 0.4097051795286934,
+      "oof_roc_auc": 0.7094637717500157,
+      "oof_precision_05": 0.14774114774114774,
+      "oof_recall_05": 0.4600760456273764,
+      "oof_f1_05": 0.22365988909426987,
+      "tn": 23078,
+      "fp": 1396,
+      "fn": 284,
+      "tp": 242
+    },
+    {
+      "model": "LogisticRegression",
+      "oof_pr_auc": 0.40011900386623056,
+      "oof_roc_auc": 0.7013203427490833,
+      "oof_precision_05": 0.0641923436041083,
+      "oof_recall_05": 0.5228136882129277,
+      "oof_f1_05": 0.11434511434511435,
+      "tn": 20465,
+      "fp": 4009,
+      "fn": 251,
+      "tp": 275
+    },
+    {
+      "model": "DummyClassifier",
+      "oof_pr_auc": 0.02105733205330753,
+      "oof_roc_auc": 0.5004047905575902,
+      "oof_precision_05": 0.02186878727634195,
+      "oof_recall_05": 0.02091254752851711,
+      "oof_f1_05": 0.021379980563654033,
+      "tn": 23982,
+      "fp": 492,
+      "fn": 515,
+      "tp": 11
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "random_seed": 42,
+  "total_rows": 25000,
+  "positive_claims": 526,
+  "negative_claims": 24474,
+  "positive_rate_pct": 2.104,
+  "numeric_features": [
+    "submitted_amount",
+    "number_of_service_lines",
+    "distinct_service_count",
+    "repeated_service_flag",
+    "total_quantity",
+    "total_line_amount",
+    "average_line_amount",
+    "max_unit_to_std_ratio",
+    "claim_month",
+    "claim_quarter",
+    "claim_day_of_week"
+  ],
+  "categorical_features": [
+    "care_setting",
+    "provider_type",
+    "provider_tier",
+    "diagnosis_category",
+    "gender",
+    "insurance_plan",
+    "age_band"
+  ],
+  "excluded_for_leakage_or_availability": [
+    "claim_id",
+    "claim_number",
+    "patient_id",
+    "length_of_stay_days",
+    "claim_status",
+    "approved_amount",
+    "paid_amount",
+    "approved_to_submitted_ratio",
+    "paid_to_approved_ratio",
+    "payment_record_count",
+    "successful_payment_count",
+    "pending_payment_count",
+    "successful_payment_amount",
+    "first_payment_delay_days",
+    "synthetic_anomaly_ground_truth metadata"
+  ],
+  "sgkf_folds": [
+    {
+      "fold": 0,
+      "train_rows": 20004,
+      "val_rows": 4996,
+      "val_pos": 104,
+      "val_neg": 4892,
+      "val_pos_pct": 2.082,
+      "patient_overlap": 0
+    },
+    {
+      "fold": 1,
+      "train_rows": 19996,
+      "val_rows": 5004,
+      "val_pos": 107,
+      "val_neg": 4897,
+      "val_pos_pct": 2.138,
+      "patient_overlap": 0
+    },
+    {
+      "fold": 2,
+      "train_rows": 19996,
+      "val_rows": 5004,
+      "val_pos": 107,
+      "val_neg": 4897,
+      "val_pos_pct": 2.138,
+      "patient_overlap": 0
+    },
+    {
+      "fold": 3,
+      "train_rows": 20002,
+      "val_rows": 4998,
+      "val_pos": 104,
+      "val_neg": 4894,
+      "val_pos_pct": 2.081,
+      "patient_overlap": 0
+    },
+    {
+      "fold": 4,
+      "train_rows": 20002,
+      "val_rows": 4998,
+      "val_pos": 104,
+      "val_neg": 4894,
+      "val_pos_pct": 2.081,
+      "patient_overlap": 0
+    }
+  ],
+  "chrono_split": [
+    {
+      "split": "train (Jan-Sep 2025)",
+      "rows": 18441,
+      "pos": 395,
+      "neg": 18046,
+      "pos_pct": 2.142
+    },
+    {
+      "split": "test (Oct-Dec 2025)",
+      "rows": 6559,
+      "pos": 131,
+      "neg": 6428,
+      "pos_pct": 1.997
+    }
+  ]
+}

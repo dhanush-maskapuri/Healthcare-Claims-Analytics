@@ -1,0 +1,10 @@
+model,K,tp_in_top_k,precision_at_k,recall_at_k
+RandomForest_Tuned,100,57,0.57,0.4351
+RandomForest_Tuned,250,59,0.236,0.4504
+RandomForest_Tuned,500,64,0.128,0.4885
+HistGradientBoosting_Tuned,100,56,0.56,0.4275
+HistGradientBoosting_Tuned,250,60,0.24,0.458
+HistGradientBoosting_Tuned,500,68,0.136,0.5191
+LogisticRegression_Tuned,100,55,0.55,0.4198
+LogisticRegression_Tuned,250,64,0.256,0.4885
+LogisticRegression_Tuned,500,70,0.14,0.5344

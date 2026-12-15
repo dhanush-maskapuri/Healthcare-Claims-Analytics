@@ -1,0 +1,48 @@
+transformed_feature,mean_abs_shap
+num__distinct_service_count,1.733994839099891
+num__number_of_service_lines,1.542348665534482
+num__max_unit_to_std_ratio,0.6003797516894731
+num__repeated_service_flag,0.39597987253691397
+cat__gender_Female,0.13495618650341867
+cat__insurance_plan_Platinum,0.0996297579982654
+cat__age_band_26-40,0.08262701287696862
+num__total_quantity,0.06397147291665709
+cat__diagnosis_category_Cardiovascular,0.04724246064051879
+num__claim_month,0.03528554945390716
+cat__age_band_56-70,0.031067755094645082
+cat__age_band_71+,0.029299144740079715
+cat__diagnosis_category_Dermatology,0.025619190180857947
+cat__provider_tier_Tier 2,0.022180575427112284
+cat__age_band_<=25,0.021866923747421368
+num__average_line_amount,0.020631064227532296
+cat__diagnosis_category_Endocrine,0.019843003282209223
+num__claim_quarter,0.012272424118889104
+cat__provider_type_Hospital,0.011289792345317781
+cat__insurance_plan_Gold,0.011176311916163284
+cat__gender_Other,0.010938330914716497
+cat__provider_tier_Tier 1,0.010242097667474822
+num__total_line_amount,0.00967549851141308
+cat__gender_Not disclosed,0.007124206354179784
+cat__diagnosis_category_Respiratory,0.0066334111143478225
+num__claim_day_of_week,0.00568432827846852
+cat__diagnosis_category_Dental,0.004785873225237051
+cat__diagnosis_category_Maternal,0.004170219568085823
+cat__diagnosis_category_Ophthalmology,0.003347378639515258
+cat__provider_type_Clinic,0.0031628949521416605
+cat__care_setting_Inpatient,0.0028273115840269413
+cat__insurance_plan_Basic,0.002088090419695238
+cat__diagnosis_category_Orthopedic,0.0019071083592877467
+cat__diagnosis_category_Injury,0.0014405419246219134
+num__submitted_amount,0.0
+cat__provider_type_Diagnostic Centre,0.0
+cat__care_setting_Outpatient,0.0
+cat__provider_tier_Tier 3,0.0
+cat__diagnosis_category_Gastrointestinal,0.0
+cat__diagnosis_category_Other,0.0
+cat__diagnosis_category_Neurological,0.0
+cat__diagnosis_category_General illness,0.0
+cat__diagnosis_category_Renal,0.0
+cat__gender_Male,0.0
+cat__diagnosis_category_Preventive,0.0
+cat__insurance_plan_Silver,0.0
+cat__age_band_41-55,0.0

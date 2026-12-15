@@ -1,0 +1,98 @@
+{
+  "random_seed": 42,
+  "train_rows_jan_sep": 18441,
+  "holdout_rows_oct_dec": 6559,
+  "original_predictors": 18,
+  "transformed_features": 47,
+  "background_sample_size": 500,
+  "models": {
+    "LogisticRegression_Tuned": {
+      "explainer": "shap.LinearExplainer",
+      "output_scale": "log_odds",
+      "params": "{'C': 'deprecated', 'alpha': 1.0, 'class_weight': None, 'dual': 'deprecated', 'fit_intercept': True, 'intercept_scaling': 'deprecated', 'l1_ratio': 1.0, 'max_iter': 1000, 'random_state': 42, 'solver': 'liblinear', 'tol': 0.0001, 'verbose': 0, 'warm_start': False}",
+      "shap_shape": [
+        6559,
+        47
+      ],
+      "expected_value": -4.4012080511061855,
+      "reconstruction_max_abs_error": 2.1316282072803006e-14,
+      "reconstruction_mean_abs_error": 4.4287048660302782e-16,
+      "top_5_grouped_features": [
+        {
+          "original_feature": "distinct_service_count",
+          "mean_abs_shap": 1.7339948390998534,
+          "mean_signed_shap": -0.042704456678916335,
+          "rank": 1
+        },
+        {
+          "original_feature": "number_of_service_lines",
+          "mean_abs_shap": 1.5423486655345027,
+          "mean_signed_shap": 0.002514716769611307,
+          "rank": 2
+        },
+        {
+          "original_feature": "max_unit_to_std_ratio",
+          "mean_abs_shap": 0.600379751689472,
+          "mean_signed_shap": 0.03500054744338071,
+          "rank": 3
+        },
+        {
+          "original_feature": "repeated_service_flag",
+          "mean_abs_shap": 0.39597987253687494,
+          "mean_signed_shap": 0.036536859368723244,
+          "rank": 4
+        },
+        {
+          "original_feature": "gender",
+          "mean_abs_shap": 0.14215428640785358,
+          "mean_signed_shap": 0.005694275763108032,
+          "rank": 5
+        }
+      ]
+    },
+    "RandomForest_Tuned": {
+      "explainer": "shap.TreeExplainer",
+      "output_scale": "probability_class_1",
+      "params": "{'bootstrap': True, 'categorical_features': None, 'ccp_alpha': 0.0, 'class_weight': None, 'criterion': 'gini', 'max_depth': None, 'max_features': 0.5, 'max_leaf_nodes': None, 'max_samples': None, 'min_impurity_decrease': 0.0, 'min_samples_leaf': 5, 'min_samples_split': 20, 'min_weight_fraction_leaf': 0.0, 'monotonic_cst': None, 'n_estimators': 350, 'n_jobs': 1, 'oob_score': False, 'random_state': 42, 'verbose': 0, 'warm_start': False}",
+      "shap_shape": [
+        6559,
+        47
+      ],
+      "expected_value": 0.02141331040306149,
+      "reconstruction_max_abs_error": 1.1879386363489175e-14,
+      "reconstruction_mean_abs_error": 1.626334169813217e-16,
+      "top_5_grouped_features": [
+        {
+          "original_feature": "max_unit_to_std_ratio",
+          "mean_abs_shap": 0.015995971923453426,
+          "mean_signed_shap": 0.0010890120435016865,
+          "rank": 1
+        },
+        {
+          "original_feature": "distinct_service_count",
+          "mean_abs_shap": 0.009485092108035975,
+          "mean_signed_shap": -0.006192565146975157,
+          "rank": 2
+        },
+        {
+          "original_feature": "number_of_service_lines",
+          "mean_abs_shap": 0.005433884231610211,
+          "mean_signed_shap": 0.00368295544124809,
+          "rank": 3
+        },
+        {
+          "original_feature": "average_line_amount",
+          "mean_abs_shap": 0.002319779238622782,
+          "mean_signed_shap": 0.0016851430113986017,
+          "rank": 4
+        },
+        {
+          "original_feature": "repeated_service_flag",
+          "mean_abs_shap": 0.0021994238612456775,
+          "mean_signed_shap": -2.7195880245801298e-05,
+          "rank": 5
+        }
+      ]
+    }
+  }
+}

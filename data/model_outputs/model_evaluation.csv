@@ -1,0 +1,11 @@
+stage,model_name,evaluation_partition,pr_auc,roc_auc,precision_05,recall_05,f1_05,precision_at_100,recall_at_100,precision_at_250,recall_at_250,is_primary_candidate
+6C_Baseline,RandomForest,5_fold_StratifiedGroupKFold_OOF,0.419949,0.727832,0.987261,0.294677,0.45388,,,,,False
+6C_Baseline,HistGradientBoosting,5_fold_StratifiedGroupKFold_OOF,0.40662,0.712774,0.147741,0.460076,0.22366,,,,,False
+6C_Baseline,LogisticRegression,5_fold_StratifiedGroupKFold_OOF,0.402036,0.701905,0.064192,0.522814,0.114345,,,,,False
+6C_Baseline,DummyClassifier,5_fold_StratifiedGroupKFold_OOF,0.021181,0.500337,0.021869,0.020913,0.02138,,,,,False
+6D_Tuned_CV,RandomForest_Tuned,5_fold_StratifiedGroupKFold_OOF,0.442732,0.728041,0.94359,0.34981,0.510402,1.0,0.1901,0.8,0.3802,False
+6D_Tuned_CV,HistGradientBoosting_Tuned,5_fold_StratifiedGroupKFold_OOF,0.429548,0.725505,,,,,,,,False
+6D_Tuned_CV,LogisticRegression_Tuned,5_fold_StratifiedGroupKFold_OOF,0.428072,0.710257,,,,,,,,True
+6E_Chronological_Holdout,RandomForest_Tuned,chronological_holdout_oct_dec_2025,0.454346,0.74479,0.944444,0.389313,0.551351,0.57,0.4351,0.236,0.4504,False
+6E_Chronological_Holdout,LogisticRegression_Tuned,chronological_holdout_oct_dec_2025,0.452598,0.757786,0.955556,0.328244,0.488636,0.55,0.4198,0.256,0.4885,True
+6E_Chronological_Holdout,HistGradientBoosting_Tuned,chronological_holdout_oct_dec_2025,0.452076,0.751305,0.171582,0.48855,0.253968,0.56,0.4275,0.24,0.458,False
